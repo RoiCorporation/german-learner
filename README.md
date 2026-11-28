@@ -1,4 +1,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/31f5d30a47e075d6c60e84ebeda0348b/raw/test.json)
+
 
 
 
