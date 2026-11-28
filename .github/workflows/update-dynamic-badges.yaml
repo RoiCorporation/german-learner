@@ -17,9 +17,12 @@ jobs:
     
     steps:
 
+      # Checkout repository
+      - name: Read stats
+        uses: actions/checkout@v4
+
       # Read stats from the JSON file
       - name: Read stats
-        uses: actions/checkout@v2
         run: |
           echo "streak_days=$(jq -r '.learner_performance.streak_days' ${{ env.STATS_FILE_PATH }})" >> $GITHUB_OUTPUT
           echo "hit_rate_percentage=$(jq -r '.learner_performance.hit_rate_percentage' ${{ env.STATS_FILE_PATH }})" >> "$GITHUB_OUTPUT"
