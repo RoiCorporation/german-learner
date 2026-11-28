@@ -13,7 +13,7 @@ jobs:
       with:
         auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
         gistID: 31f5d30a47e075d6c60e84ebeda0348b
-        filename: test.json
-        label: Hello
-        message: World
+        filename: dynamic-badges-test.json.json
+        label: NANA
+        message: BLABLA
         color: yellow
