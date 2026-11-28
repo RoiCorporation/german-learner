@@ -1,0 +1,19 @@
+name: Update dynamic badges
+
+on: [push]
+
+jobs:
+  update-badges:
+    runs-on: ubuntu-latest
+    steps:
+
+    - name: Update dynamic badges
+      uses: schneegans/dynamic-badges-action@v1.9.0
+
+      with:
+        auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
+        gistID: 31f5d30a47e075d6c60e84ebeda0348b
+        filename: test.json
+        label: Hello
+        message: World
+        color: yellow
