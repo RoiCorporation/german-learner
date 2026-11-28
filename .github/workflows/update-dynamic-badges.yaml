@@ -38,6 +38,6 @@ jobs:
           label: Streak
           message: ${{ env.streak_days }} days
           valColorRange: ${{ env.streak_days }}
-          maxColorRange: 20
+          maxColorRange: 70
           minColorRange: 0
           cacheSeconds: 3600
