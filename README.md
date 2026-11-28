@@ -1,5 +1,5 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-![Streak badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/f9bf74aa8ba81532ed0785eaf096eb9c/raw/german-learner-dynamic-badges.json&?v0003)
+![Streak badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/f9bf74aa8ba81532ed0785eaf096eb9c/raw/german-learner-dynamic-badges.json&?v0004)
 
 
 
