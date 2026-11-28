@@ -17,8 +17,8 @@ jobs:
     
     steps:
 
-      # Checkout repository
-      - name: Read stats
+      # Checkout current repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       # Read stats from the JSON file
