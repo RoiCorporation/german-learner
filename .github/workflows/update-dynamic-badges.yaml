@@ -52,6 +52,6 @@ jobs:
           label: Hit rate
           message: ${{ env.hit_rate_percentage }} %
           valColorRange: ${{ env.hit_rate_percentage }}
-          maxColorRange: 100
+          maxColorRange: 160
           minColorRange: 0
           cacheSeconds: 3600
