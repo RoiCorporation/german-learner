@@ -24,8 +24,8 @@ jobs:
       # Read stats from the JSON file
       - name: Read stats
         run: |
-          echo "streak_days=$(jq -r '.learner_performance.streak_days' ${{ env.STATS_FILE_PATH }})" >> $GITHUB_OUTPUT
-          echo "hit_rate_percentage=$(jq -r '.learner_performance.hit_rate_percentage' ${{ env.STATS_FILE_PATH }})" >> "$GITHUB_OUTPUT"
+          echo "streak_days=$(jq -r '.learner_performance.streak_days' ${{ env.STATS_FILE_PATH }})" >> $GITHUB_ENV
+          echo "hit_rate_percentage=$(jq -r '.learner_performance.hit_rate_percentage' ${{ env.STATS_FILE_PATH }})" >> "$GITHUB_ENV"
 
       # Update dynamic badges with the values read in the previous step
       - name: Update dynamic badges
@@ -36,5 +36,5 @@ jobs:
           gistID: ${{ env.GIST_ID }}
           filename: ${{ env.GIST_FILENAME }}
           label: Streak
-          message: ${{ steps.config.outputs.streak_days }} days
+          message: ${{ env.streak_days }} days
           color: orange
