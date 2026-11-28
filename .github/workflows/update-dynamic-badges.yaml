@@ -11,9 +11,10 @@ jobs:
 
     # Environment configuration variables
     env:
-      GIST_ID: f9bf74aa8ba81532ed0785eaf096eb9c
-      GIST_FILENAME: german-learner-dynamic-badges.json
+      GIST_ID: 0cd45a7e5bc859007b8ae961aef6b870
       STATS_FILE_PATH: stats.json
+      STREAK_BADGE_GIST_JSON: streak-badge.json
+      HIT_RATE_BADGE_GIST_JSON: hit-rate-badge.json
     
     steps:
 
@@ -27,17 +28,30 @@ jobs:
           echo "streak_days=$(jq -r '.learner_performance.streak_days' ${{ env.STATS_FILE_PATH }})" >> $GITHUB_ENV
           echo "hit_rate_percentage=$(jq -r '.learner_performance.hit_rate_percentage' ${{ env.STATS_FILE_PATH }})" >> "$GITHUB_ENV"
 
-      # Update dynamic badges with the values read in the previous step
-      - name: Update dynamic badges
+      # Update streak badge
+      - name: Update streak badge
         uses: schneegans/dynamic-badges-action@v1.9.0
-
         with:
           auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
           gistID: ${{ env.GIST_ID }}
-          filename: ${{ env.GIST_FILENAME }}
+          filename: ${{ env.STREAK_BADGE_GIST_JSON }}
           label: Current streak
           message: ${{ env.streak_days }} days
           valColorRange: ${{ env.streak_days }}
           maxColorRange: 70
+          minColorRange: 0
+          cacheSeconds: 3600
+
+      # Update hit rate badge
+      - name: Update hit rate badge
+        uses: schneegans/dynamic-badges-action@v1.9.0
+        with:
+          auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
+          gistID: ${{ env.GIST_ID }}
+          filename: ${{ env.HIT_RATE_BADGE_GIST_JSON }}
+          label: Hit rate
+          message: ${{ env.hit_rate_percentage }} %
+          valColorRange: ${{ env.hit_rate_percentage }}
+          maxColorRange: 100
           minColorRange: 0
           cacheSeconds: 3600
