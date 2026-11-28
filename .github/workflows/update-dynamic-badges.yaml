@@ -37,4 +37,6 @@ jobs:
           filename: ${{ env.GIST_FILENAME }}
           label: Streak
           message: ${{ env.streak_days }} days
-          color: orange
+          valColorRange: ${{ env.streak_days }}
+          maxColorRange: 100
+          minColorRange: 0
