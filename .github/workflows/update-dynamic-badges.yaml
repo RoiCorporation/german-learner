@@ -11,8 +11,8 @@ jobs:
 
     # Environment configuration variables
     env:
-      GIST_ID: fc3081c83a292c298145982816bf5e01
-      GIST_FILENAME: dynamic-test.json
+      GIST_ID: f9bf74aa8ba81532ed0785eaf096eb9c
+      GIST_FILENAME: german-learner-dynamic-badges.json
       STATS_FILE_PATH: stats.json
     
     steps:
