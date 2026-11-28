@@ -35,7 +35,7 @@ jobs:
           auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
           gistID: ${{ env.GIST_ID }}
           filename: ${{ env.GIST_FILENAME }}
-          label: Streak
+          label: Current streak
           message: ${{ env.streak_days }} days
           valColorRange: ${{ env.streak_days }}
           maxColorRange: 70
