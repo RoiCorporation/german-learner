@@ -19,7 +19,7 @@ jobs:
 
       # Checkout current repository
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       # Read stats from the JSON file
       - name: Read stats
@@ -38,5 +38,5 @@ jobs:
           label: Streak
           message: ${{ steps.config.outputs.streak_days }} days
           valColorRange: ${{ steps.config.outputs.streak_days }}
-          maxColorRange: 1000
+          maxColorRange: 100
           minColorRange: 0
