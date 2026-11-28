@@ -40,3 +40,4 @@ jobs:
           valColorRange: ${{ env.streak_days }}
           maxColorRange: 20
           minColorRange: 0
+          cacheSeconds: 3600
