@@ -1,0 +1,39 @@
+name: Update dynamic badges
+
+on: 
+  push:
+  #schedule:
+  #  - cron: "0 3 * * *"  # Run at 03:00 every day
+
+jobs:
+  update-badges:
+    runs-on: ubuntu-latest
+
+    # Environment configuration variables
+    env:
+      GIST_ID: f9bf74aa8ba81532ed0785eaf096eb9c
+      GIST_FILENAME: german-learner-dynamic-badges.json
+      STATS_FILE_PATH: stats.json
+    
+    steps:
+
+      # Read stats from the JSON file
+      - name: Read stats
+        uses: actions/checkout@v2
+        run: |
+          echo "streak_days=$(jq -r '.learner_performance.streak_days' ${{ env.STATS_FILE_PATH }})" >> $GITHUB_OUTPUT
+          echo "hit_rate_percentage=$(jq -r '.learner_performance.hit_rate_percentage' ${{ env.STATS_FILE_PATH }})" >> "$GITHUB_OUTPUT"
+
+      # Update dynamic badges with the values read in the previous step
+      - name: Update dynamic badges
+        uses: schneegans/dynamic-badges-action@v1.9.0
+
+        with:
+          auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
+          gistID: ${{ env.GIST_ID }}
+          filename: ${{ env.GIST_FILENAME }}
+          label: Streak
+          message: ${{ steps.config.outputs.streak_days }} days
+          valColorRange: ${{ steps.config.outputs.streak_days }}
+          maxColorRange: 1000
+          minColorRange: 0
