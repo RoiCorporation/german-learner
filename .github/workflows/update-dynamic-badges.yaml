@@ -1,8 +1,8 @@
 name: Update dynamic badges
 
-on: 
-  schedule:
-    - cron: "0 3 * * *"  # Run at 03:00 every day
+on: [push]
+  #schedule:
+  #  - cron: "0 3 * * *"  # Run at 03:00 every day
 
 jobs:
   update-badges:
@@ -34,7 +34,7 @@ jobs:
           auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
           gistID: ${{ env.GIST_ID }}
           filename: ${{ env.STREAK_BADGE_GIST_JSON }}
-          label: Current streak
+          label: 🔥 Current streak
           message: ${{ env.streak_days }} days
           valColorRange: ${{ env.streak_days }}
           maxColorRange: 70
@@ -48,7 +48,7 @@ jobs:
           auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
           gistID: ${{ env.GIST_ID }}
           filename: ${{ env.HIT_RATE_BADGE_GIST_JSON }}
-          label: Hit rate
+          label: 🎯 Hit rate
           message: ${{ env.hit_rate_percentage }} %
           valColorRange: ${{ env.hit_rate_percentage }}
           maxColorRange: 100
