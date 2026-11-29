@@ -14,6 +14,7 @@ jobs:
       STATS_DB_URL: ${{ secrets.STATS_DB_URL }}
       STREAK_BADGE_GIST_JSON: streak-badge.json
       HIT_RATE_BADGE_GIST_JSON: hit-rate-badge.json
+      WORD_COUNT_BADGE_GIST_JSON: word-count-badge.json
     
     steps:
 
@@ -28,11 +29,12 @@ jobs:
           sudo apt-get install -y postgresql-client
 
           STATS=$(psql "$STATS_DB_URL" -X -q -t -A -F ',' \
-            -c "SELECT hit_rate_percentage, streak_days FROM stats LIMIT 1;")
+            -c "SELECT hit_rate_percentage, streak_days, word_count FROM stats LIMIT 1;")
 
-          IFS=',' read -r HIT_RATE_PERCENTAGE STREAK_DAYS <<< "$STATS"
-          echo "HIT_RATE_PERCENTAGE=$HIT_RATE_PERCENTAGE" >> "$GITHUB_ENV"
+          IFS=',' read -r HIT_RATE_PERCENTAGE STREAK_DAYS WORD_COUNT <<< "$STATS"
           echo "STREAK_DAYS=$STREAK_DAYS" >> "$GITHUB_ENV"
+          echo "HIT_RATE_PERCENTAGE=$HIT_RATE_PERCENTAGE" >> "$GITHUB_ENV"
+          echo "WORD_COUNT=$WORD_COUNT" >> "$GITHUB_ENV"
 
       # Update streak badge
       - name: Update streak badge
@@ -61,3 +63,15 @@ jobs:
           maxColorRange: 100
           minColorRange: 0
           cacheSeconds: 3600
+
+      # Update word count badge
+      - name: Update word count badge
+        uses: schneegans/dynamic-badges-action@v1.9.0
+        with:
+          auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
+          gistID: ${{ env.GIST_ID }}
+          filename: ${{ env.WORD_COUNT_BADGE_GIST_JSON }}
+          label: 💬 Word count
+          message: ${{ env.WORD_COUNT }} days
+          valColorRange: ${{ env.WORD_COUNT }}
+          color: blue

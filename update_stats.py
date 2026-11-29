@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 import os
 
 
-def update_stats(new_hit_rate_percentage: int) -> None:
+def update_stats(new_hit_rate_percentage: int, word_count: int) -> None:
 
     # Load environment variables from .env
     load_dotenv()
@@ -25,8 +25,12 @@ def update_stats(new_hit_rate_percentage: int) -> None:
                 CHECK (hit_rate_percentage >= 0)
                 CHECK (hit_rate_percentage <= 100)
                 DEFAULT 0,
-            streak_days INTEGER NOT NULL CHECK (streak_days >= 0)
+            streak_days INTEGER NOT NULL
+                CHECK (streak_days >= 0)
                 DEFAULT 1,
+            word_count INTEGER NOT NULL
+                CHECK (word_count >= 0)
+                DEFAULT 0,
             last_date_used DATE NOT NULL
                 DEFAULT CURRENT_DATE
         );
@@ -34,8 +38,8 @@ def update_stats(new_hit_rate_percentage: int) -> None:
 
     # Initialize values (only if table is empty)
     cursor.execute(query="""
-        INSERT INTO stats (hit_rate_percentage, streak_days, last_date_used)
-        SELECT 0, 1, CURRENT_DATE
+        INSERT INTO stats (hit_rate_percentage, streak_days, word_count, last_date_used)
+        SELECT 0, 1, 0, CURRENT_DATE
         WHERE NOT EXISTS (
             SELECT 1 FROM stats
         );
@@ -44,7 +48,7 @@ def update_stats(new_hit_rate_percentage: int) -> None:
 
     # Get current stats
     cursor.execute(query="SELECT * FROM stats;")
-    _, _, streak_days, last_date_used = cursor.fetchall()[0]
+    _, _, streak_days, _,last_date_used = cursor.fetchall()[0]
     
     days_since_last_use = (datetime.date(datetime.now()) - last_date_used).days
 
@@ -65,8 +69,8 @@ def update_stats(new_hit_rate_percentage: int) -> None:
     cursor.execute(query=f"""
         UPDATE stats 
         SET 
-            (hit_rate_percentage, streak_days, last_date_used) = 
-            ({new_hit_rate_percentage}, {streak_days}, CURRENT_DATE)
+            (hit_rate_percentage, streak_days, word_count, last_date_used) = 
+            ({new_hit_rate_percentage}, {streak_days}, {word_count}, CURRENT_DATE)
         WHERE id = 1;
     """)
     connection.commit()

@@ -366,11 +366,12 @@ def learner(word_dictionary: dict[str, str]) -> int:
                 f"{Fore.red}Incorrecto!{Style.reset}\n{item_original_lang}  ----> {item_translated_lang}\n\n")
 
         word_dictionary_copy.pop(item_original_lang)
-
+        
+    print("\n")
     return words_guessed_correctly
 
 
-def show(word_dictionary):
+def show(word_dictionary: dict[str, str]) -> None:
     """
     Method to display the list of stored words of a specific topic
     """
@@ -383,6 +384,16 @@ def show(word_dictionary):
     for element in word_dictionary:
         print(element, (max_len_word_dictionary - len(element))
               * " ", "         ", word_dictionary[element])
+    print("\n")
+
+def calculate_word_count() -> int:
+    return (
+        len(colores) + len(dias_meses_y_estaciones) * len(partes_de_la_cara) +
+        len(medios_de_transporte) * len(ropa) + len(partes_del_cuerpo_humano) +
+        len(animales) + len(deportes) + len(familia) + len(partes_de_la_casa) +
+        len(profesiones) + len(ciudad) + len(paisaje) + len(frutas_y_verduras) +
+        len(mobiliario) + len(colegio) + len(salud) + len(tiempo)
+    )
 
 
 def main() -> int:
@@ -454,75 +465,75 @@ def main() -> int:
                                 )
 
             if vocab_input == "4":
-                words_guessed_correctly += learner(colores)
+                words_guessed_correctly += learner(word_dictionary=colores)
                 total_words_reviewed += len(colores)
 
             elif vocab_input == "5":
-                words_guessed_correctly += learner(dias_meses_y_estaciones)
+                words_guessed_correctly += learner(word_dictionary=dias_meses_y_estaciones)
                 total_words_reviewed += len(dias_meses_y_estaciones)
 
             elif vocab_input == "6":
-                words_guessed_correctly += learner(partes_de_la_cara)
+                words_guessed_correctly += learner(word_dictionary=partes_de_la_cara)
                 total_words_reviewed += len(partes_de_la_cara)
 
             elif vocab_input == "7":
-                words_guessed_correctly += learner(medios_de_transporte)
+                words_guessed_correctly += learner(word_dictionary=medios_de_transporte)
                 total_words_reviewed += len(medios_de_transporte)
 
             elif vocab_input == "8":
-                words_guessed_correctly += learner(ropa)
+                words_guessed_correctly += learner(word_dictionary=ropa)
                 total_words_reviewed += len(ropa)
 
             elif vocab_input == "9":
-                words_guessed_correctly += learner(partes_del_cuerpo_humano)
+                words_guessed_correctly += learner(word_dictionary=partes_del_cuerpo_humano)
                 total_words_reviewed += len(partes_del_cuerpo_humano)
 
             elif vocab_input == "10":
-                words_guessed_correctly += learner(animales)
+                words_guessed_correctly += learner(word_dictionary=animales)
                 total_words_reviewed += len(animales)
 
             elif vocab_input == "11":
-                words_guessed_correctly += learner(deportes)
+                words_guessed_correctly += learner(word_dictionary=deportes)
                 total_words_reviewed += len(deportes)
 
             elif vocab_input == "12":
-                words_guessed_correctly += learner(familia)
+                words_guessed_correctly += learner(word_dictionary=familia)
                 total_words_reviewed += len(familia)
 
             elif vocab_input == "13":
-                words_guessed_correctly += learner(partes_de_la_casa)
+                words_guessed_correctly += learner(word_dictionary=partes_de_la_casa)
                 total_words_reviewed += len(partes_de_la_casa)
 
             elif vocab_input == "14":
-                words_guessed_correctly += learner(profesiones)
+                words_guessed_correctly += learner(word_dictionary=profesiones)
                 total_words_reviewed += len(profesiones)
 
             elif vocab_input == "15":
-                words_guessed_correctly += learner(ciudad)
+                words_guessed_correctly += learner(word_dictionary=ciudad)
                 total_words_reviewed += len(ciudad)
 
             elif vocab_input == "16":
-                words_guessed_correctly += learner(paisaje)
+                words_guessed_correctly += learner(word_dictionary=paisaje)
                 total_words_reviewed += len(paisaje)
 
             elif vocab_input == "17":
-                words_guessed_correctly += learner(frutas_y_verduras)
+                words_guessed_correctly += learner(word_dictionary=frutas_y_verduras)
                 total_words_reviewed += len(frutas_y_verduras)
 
             elif vocab_input == "18":
-                words_guessed_correctly += learner(mobiliario)
+                words_guessed_correctly += learner(word_dictionary=mobiliario)
                 total_words_reviewed += len(mobiliario)
 
             elif vocab_input == "19":
-                words_guessed_correctly += learner(colegio)
+                words_guessed_correctly += learner(word_dictionary=colegio)
                 total_words_reviewed += len(colegio)
 
             elif vocab_input == "20":
-                words_guessed_correctly += learner(salud)
+                words_guessed_correctly += learner(word_dictionary=salud)
                 total_words_reviewed += len(salud)
 
             elif vocab_input == "21":
-                words_guessed_correctly += learner(tiempo)
+                words_guessed_correctly += learner(word_dictionary=tiempo)
                 total_words_reviewed += len(tiempo)
 
             else:
@@ -530,9 +541,9 @@ def main() -> int:
 
         if (0 < total_words_reviewed):
             update_stats(
-                int((words_guessed_correctly / total_words_reviewed) * 100)
+                new_hit_rate_percentage=int((words_guessed_correctly / total_words_reviewed) * 100),
+                word_count=calculate_word_count()
             )
-
 
     # _________________________________________________________________________________________________________________________#
 
@@ -590,58 +601,58 @@ def main() -> int:
                                 )
 
             if lists_input == "4":
-                show(colores)
+                show(word_dictionary=colores)
 
             elif lists_input == "5":
-                show(dias_meses_y_estaciones)
+                show(word_dictionary=dias_meses_y_estaciones)
 
             elif lists_input == "6":
-                show(partes_de_la_cara)
+                show(word_dictionary=partes_de_la_cara)
 
             elif lists_input == "7":
-                show(medios_de_transporte)
+                show(word_dictionary=medios_de_transporte)
 
             elif lists_input == "8":
-                show(ropa)
+                show(word_dictionary=ropa)
 
             elif lists_input == "9":
-                show(partes_del_cuerpo_humano)
+                show(word_dictionary=partes_del_cuerpo_humano)
 
             elif lists_input == "10":
-                show(animales)
+                show(word_dictionary=animales)
 
             elif lists_input == "11":
-                show(deportes)
+                show(word_dictionary=deportes)
 
             elif lists_input == "12":
-                show(familia)
+                show(word_dictionary=familia)
 
             elif lists_input == "13":
-                show(partes_de_la_casa)
+                show(word_dictionary=partes_de_la_casa)
 
             elif lists_input == "14":
-                show(profesiones)
+                show(word_dictionary=profesiones)
 
             elif lists_input == "15":
-                show(ciudad)
+                show(word_dictionary=ciudad)
 
             elif lists_input == "16":
-                show(paisaje)
+                show(word_dictionary=paisaje)
 
             elif lists_input == "17":
-                show(frutas_y_verduras)
+                show(word_dictionary=frutas_y_verduras)
 
             elif lists_input == "18":
-                show(mobiliario)
+                show(word_dictionary=mobiliario)
 
             elif lists_input == "19":
-                show(colegio)
+                show(word_dictionary=colegio)
 
             elif lists_input == "20":
-                show(salud)
+                show(word_dictionary=salud)
 
             elif lists_input == "21":
-                show(tiempo)
+                show(word_dictionary=tiempo)
 
             else:
                 continue
