@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 import os
 
 
-def update_stats() -> None:
+def update_stats(new_hit_rate_percentage: int) -> None:
 
     # Load environment variables from .env
     load_dotenv()
@@ -23,16 +23,19 @@ def update_stats() -> None:
             id SERIAL PRIMARY KEY,
             hit_rate_percentage INTEGER NOT NULL 
                 CHECK (hit_rate_percentage >= 0)
-                CHECK (hit_rate_percentage <= 100),
-            streak_days INTEGER NOT NULL CHECK (streak_days >= 0),
+                CHECK (hit_rate_percentage <= 100)
+                DEFAULT 0,
+            streak_days INTEGER NOT NULL CHECK (streak_days >= 0)
+                DEFAULT 1,
             last_date_used DATE NOT NULL
+                DEFAULT CURRENT_DATE
         );
     """)
 
-    # Insert current values (only if table is empty)
+    # Initialize values (only if table is empty)
     cursor.execute(query="""
         INSERT INTO stats (hit_rate_percentage, streak_days, last_date_used)
-        SELECT 0, 0, CURRENT_DATE
+        SELECT 0, 1, CURRENT_DATE
         WHERE NOT EXISTS (
             SELECT 1 FROM stats
         );
@@ -41,12 +44,19 @@ def update_stats() -> None:
 
     # Get current stats
     cursor.execute(query="SELECT * FROM stats;")
-    _, hit_rate_percentage, streak_days, last_date_used = cursor.fetchall()[0]
+    _, _, streak_days, last_date_used = cursor.fetchall()[0]
+    
+    days_since_last_use = (datetime.date(datetime.now()) - last_date_used).days
 
-    if 1 >= ((datetime.date(datetime.now()) - last_date_used).days):
+    if 1 > days_since_last_use:
+        # Don't count same-day runs for the streak calculation
+        pass
+
+    elif 1 == days_since_last_use: 
         # Streak continues, it must be increased
+        print((datetime.date(datetime.now()) - last_date_used).days)
         streak_days = streak_days + 1
-
+        
     else:
         # Streak broken, it must be reset
         streak_days = 1
@@ -56,7 +66,7 @@ def update_stats() -> None:
         UPDATE stats 
         SET 
             (hit_rate_percentage, streak_days, last_date_used) = 
-            ({hit_rate_percentage}, {streak_days}, CURRENT_DATE)
+            ({new_hit_rate_percentage}, {streak_days}, CURRENT_DATE)
         WHERE id = 1;
     """)
     connection.commit()

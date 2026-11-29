@@ -7,8 +7,7 @@ from colored import Fore, Style
 from update_stats import update_stats
 
 
-
-#_________________________________________________________________________________________________________________________#
+# _________________________________________________________________________________________________________________________#
 
 
 # lists
@@ -209,35 +208,35 @@ profesiones = {"el electricista, -a": "der Elektriker, die Elektrikerin", "el ja
                "el periodista, -a": "der Journalist, die Journalistin", "la mujer de la limpieza": "die Putzfrau",
                "el cajero, -a": "der Kassierer, die Kassiererin", "el pescador, -a": "der Fischer, die Fischerin"}
 
- 
+
 # ciudad
 ciudad = {"la calle, -s": "die Straße, die Straßen", "el cruce, -s": "die Kreuzung, die Kreuzungen", "el semáforo, -s": "die Ampel, die Ampeln",
-         "el paso de peatones, -s": "der Zebrastreifen, die Zebrastreifen", "la plaza, -s": "der Platz, die Plätze",
-         "el parking, -es": "der Parkplatz, die Parkplätze", "la casa, -s": "das Haus, die Häuser",
-         "el piso, -s": "die Wohnung, die Wohnungen", "el edificio, -s": "das Gebäude, die Gebäude",
-         "el ayuntamiento, -s": "das Rathaus, die Rathäuser", "el hospital, -es": "das Krankenhaus, die Krankenhäuser",
-         "la estación de tren, -es": "der Bahnhof, die Bahnhöfe", "la iglesia, -s": "die Kirche, die Kirchen",
-         "el estadio, -s": "das Stadion, die Stadien", "el lugar / el puesto, -s": "die Stelle, die Stellen",
-         "la gasolinera, -s": "die Tankstelle, die Tankstellen", "la farmacia, -s": "die Apotheke, die Apotheken",
-         "el puerto, -s": "der Hafen, die Häfen", "el aeropuerto, -s": "der Flughafen, die Flughäfen",
-         "la tienda, -s(1)": "das Geschäft, die Geschäfte", "la tienda, -s(2)": "der Laden, die Läden",
-         "el supermercado, -s": "der Supermarkt, die Supermärkte", "la panadería, -s": "die Bäckerei, die Bäckereien",
-         "la carnicería, -s(1)": "die Metzgerei, die Metzgereien", "la carnicería, -s(2)": "die Fleischerei, die Fleischereien",
-         "la pescadería, -s": "das Fischgeschäft, die Fischgeschäfte", "la frutería": "der Obst- und Gemüseladen",
-         "la catedral, -es": "der Dom, die Dome", "el cine, -es": "das Kino, die Kinos", "el teatro, -s": "das Theater, die Theater",
-         "la piscina, -s": "das Schwimmbad, die Schwimmbäder", "el centro comercial, -es(1)": "das Einkaufszentrum, die Einkaufszentren",
-         "el centro comercial, -es(2)": "das Geschäftszentrum, die Geschäftszentren", "el banco, -s": "die Bank, die Banken",
-         "el gimnasio, -s": "das Fitnessstudio, die Fitnessstudios", "la biblioteca, -s": 'die Bibliothek, die Bibliotheken',
-         "el barrio, -s": "die Nachbarschaft, die Nachbarschaften", "el colegio, -s": "die Schule, die Schulen",      
-         "el instituto de secundaria, -s": "die Gesamtschule, die Gesamtschulen",
-         "la universidad, -es": "die Universität, die Universitäten", "la facultad, -es": "die Fakultät, die Fakultäten",
-         "la guardería, -s": "der Kindergarten, die Kindergärten", "el hotel, -es": "das Hotel, die Hotels",
-         "el parque": "der Park", "el tráfico, s": "der Verkehr, die Verkehre",
-         "la señal de tráfico, -s": "das Verkehrszeichen, die Verkehrszeichen", "el paseo, -s": "die Promenade, die Promenaden",
-         "el paseo marítimo, -s": "die Strandpromenade, die Strandpromenaden", "el carril bici, -s": "der Radweg, die Radwege",
-         "el rascacielos, -s(1)": "das Hochhaus, die Hochhäuser", "el rascacielos, -s(2)": "der Wolkenkratzer, die Wolkenkratzer",
-         "la avenida, -s": "die Allee, die Alleen", "la presa, -s": "das Stauwerk, die Stauwerke",
-         "la cárcel, -es(1)": "das Gefängnis, die Gefängnisse", "la cárcel, -es(2)": "der Kerker, die Kerker"}
+          "el paso de peatones, -s": "der Zebrastreifen, die Zebrastreifen", "la plaza, -s": "der Platz, die Plätze",
+          "el parking, -es": "der Parkplatz, die Parkplätze", "la casa, -s": "das Haus, die Häuser",
+          "el piso, -s": "die Wohnung, die Wohnungen", "el edificio, -s": "das Gebäude, die Gebäude",
+          "el ayuntamiento, -s": "das Rathaus, die Rathäuser", "el hospital, -es": "das Krankenhaus, die Krankenhäuser",
+          "la estación de tren, -es": "der Bahnhof, die Bahnhöfe", "la iglesia, -s": "die Kirche, die Kirchen",
+          "el estadio, -s": "das Stadion, die Stadien", "el lugar / el puesto, -s": "die Stelle, die Stellen",
+          "la gasolinera, -s": "die Tankstelle, die Tankstellen", "la farmacia, -s": "die Apotheke, die Apotheken",
+          "el puerto, -s": "der Hafen, die Häfen", "el aeropuerto, -s": "der Flughafen, die Flughäfen",
+          "la tienda, -s(1)": "das Geschäft, die Geschäfte", "la tienda, -s(2)": "der Laden, die Läden",
+          "el supermercado, -s": "der Supermarkt, die Supermärkte", "la panadería, -s": "die Bäckerei, die Bäckereien",
+          "la carnicería, -s(1)": "die Metzgerei, die Metzgereien", "la carnicería, -s(2)": "die Fleischerei, die Fleischereien",
+          "la pescadería, -s": "das Fischgeschäft, die Fischgeschäfte", "la frutería": "der Obst- und Gemüseladen",
+          "la catedral, -es": "der Dom, die Dome", "el cine, -es": "das Kino, die Kinos", "el teatro, -s": "das Theater, die Theater",
+          "la piscina, -s": "das Schwimmbad, die Schwimmbäder", "el centro comercial, -es(1)": "das Einkaufszentrum, die Einkaufszentren",
+          "el centro comercial, -es(2)": "das Geschäftszentrum, die Geschäftszentren", "el banco, -s": "die Bank, die Banken",
+          "el gimnasio, -s": "das Fitnessstudio, die Fitnessstudios", "la biblioteca, -s": 'die Bibliothek, die Bibliotheken',
+          "el barrio, -s": "die Nachbarschaft, die Nachbarschaften", "el colegio, -s": "die Schule, die Schulen",
+          "el instituto de secundaria, -s": "die Gesamtschule, die Gesamtschulen",
+          "la universidad, -es": "die Universität, die Universitäten", "la facultad, -es": "die Fakultät, die Fakultäten",
+          "la guardería, -s": "der Kindergarten, die Kindergärten", "el hotel, -es": "das Hotel, die Hotels",
+          "el parque": "der Park", "el tráfico, s": "der Verkehr, die Verkehre",
+          "la señal de tráfico, -s": "das Verkehrszeichen, die Verkehrszeichen", "el paseo, -s": "die Promenade, die Promenaden",
+          "el paseo marítimo, -s": "die Strandpromenade, die Strandpromenaden", "el carril bici, -s": "der Radweg, die Radwege",
+          "el rascacielos, -s(1)": "das Hochhaus, die Hochhäuser", "el rascacielos, -s(2)": "der Wolkenkratzer, die Wolkenkratzer",
+          "la avenida, -s": "die Allee, die Alleen", "la presa, -s": "das Stauwerk, die Stauwerke",
+          "la cárcel, -es(1)": "das Gefängnis, die Gefängnisse", "la cárcel, -es(2)": "der Kerker, die Kerker"}
 
 
 # paisaje
@@ -299,19 +298,19 @@ mobiliario = {'el mueble, -s': 'das Möbel, die Möbel', 'la puerta, -s': 'die T
 
 # colegio
 colegio = {'el aula, -s': 'das Klassenzimmer, die Klassenzimmer', 'el encerado, -s': 'die Tafel, die Tafeln',
-              'la tiza, -s': 'die Tafelkreide, die Tafelkreiden', 'la papelera, -s': 'der Papierkorb, die Papierkörbe',
-              'el estuche, -s(1)': 'das Etui, die Etuis', 'el estuche, -s(2)': 'das Mäppchen, die Mäppchen',
-              'la mochila, -s(1)': 'der Rucksack, die Rucksäcke', 'la mochila, -s(2)': 'der Ranzen, die Ranzen',
-              'la mochila, -s(3)': 'der Schulranzen, die Schulranzen', 'el libro, -s': 'das Buch, die Bücher',
-              'el libro de texto, -s': 'das Schulbuch, die Schulbücher', 'el cuaderno, -s(1)': 'das Notizbuch, die Notizbücher',
-              'el cuaderno, -s(2)': 'das Heft, die Hefte', 'el lápiz, -es': 'der Bleistift, die Bleistifte',
-              'el bolígrafo, -s(1)': 'der Kugelschreiber, die Kugelschreiber', 'el bolígrafo, -s(2)': 'der Kuli, die Kulis',
-              'el afilalápiz, -es': 'der Bleistiftspitzer, die Bleistiftspitzer',
-              'la goma de borrar, -s': 'der/das Radiergummi, die Radiergummis', 'el rotulador, -es': 'der Filzstift, die Filzstifte',
-              'el papel, -es': 'das Papier, die Papiere', 'la regla, -s': 'das Lineal, die Lineale',
-              'el celo, -s': 'das Klebeband, die Klebebänder', 'la tijera, -s': 'die Schere, die Scheren',
-              'los deberes': 'die Hausaufgaben', 'el horario, -s': 'der Stundenplan, die Stundenpläne',
-              'el apunte, -s': 'die Notiz, die Notizen'}
+           'la tiza, -s': 'die Tafelkreide, die Tafelkreiden', 'la papelera, -s': 'der Papierkorb, die Papierkörbe',
+           'el estuche, -s(1)': 'das Etui, die Etuis', 'el estuche, -s(2)': 'das Mäppchen, die Mäppchen',
+           'la mochila, -s(1)': 'der Rucksack, die Rucksäcke', 'la mochila, -s(2)': 'der Ranzen, die Ranzen',
+           'la mochila, -s(3)': 'der Schulranzen, die Schulranzen', 'el libro, -s': 'das Buch, die Bücher',
+           'el libro de texto, -s': 'das Schulbuch, die Schulbücher', 'el cuaderno, -s(1)': 'das Notizbuch, die Notizbücher',
+           'el cuaderno, -s(2)': 'das Heft, die Hefte', 'el lápiz, -es': 'der Bleistift, die Bleistifte',
+           'el bolígrafo, -s(1)': 'der Kugelschreiber, die Kugelschreiber', 'el bolígrafo, -s(2)': 'der Kuli, die Kulis',
+           'el afilalápiz, -es': 'der Bleistiftspitzer, die Bleistiftspitzer',
+           'la goma de borrar, -s': 'der/das Radiergummi, die Radiergummis', 'el rotulador, -es': 'der Filzstift, die Filzstifte',
+           'el papel, -es': 'das Papier, die Papiere', 'la regla, -s': 'das Lineal, die Lineale',
+           'el celo, -s': 'das Klebeband, die Klebebänder', 'la tijera, -s': 'die Schere, die Scheren',
+           'los deberes': 'die Hausaufgaben', 'el horario, -s': 'der Stundenplan, die Stundenpläne',
+           'el apunte, -s': 'die Notiz, die Notizen'}
 
 
 # salud
@@ -341,34 +340,34 @@ tiempo = {'soleado': 'sonnig', 'nublado(1)': 'bewölkt', 'nublado(2)': 'wolkig',
           'el temporal, -es': 'der Sturm, die Stürme', 'la helada, -s': 'der Frost, die Fröste'}
 
 
+# _________________________________________________________________________________________________________________________#
 
-#_________________________________________________________________________________________________________________________#
-
-def learner(word_dictionary):
+def learner(word_dictionary: dict[str, str]) -> int:
     """
     Method to interactively train through the words of a specific topic
     """
-    sorted_word_dictionary = sorted(word_dictionary)
-    lista_auxiliar_word_dictionary = []
-    resultado_word_dictionary = ""
+    words_guessed_correctly = 0
+    word_dictionary_copy = word_dictionary.copy()
 
-    while sorted_word_dictionary != lista_auxiliar_word_dictionary:
-            índice_aleatorio_word_dictionary = random.randint(
-                0, len(sorted_word_dictionary) - 1)
-            elemento_aleatorio_word_dictionary = sorted_word_dictionary[
-                índice_aleatorio_word_dictionary]
-            if elemento_aleatorio_word_dictionary in lista_auxiliar_word_dictionary:
-                continue
+    while 0 < len(word_dictionary_copy.keys()):
+        random_index = random.randint(0, len(word_dictionary_copy.keys()) - 1)
+        item_original_lang = list(word_dictionary_copy.keys())[random_index]
+        item_translated_lang = list(word_dictionary_copy.values())[
+            random_index]
 
-            else:
-                lista_auxiliar_word_dictionary.insert(
-                    índice_aleatorio_word_dictionary, elemento_aleatorio_word_dictionary)
-                resultado_word_dictionary = input(
-                    elemento_aleatorio_word_dictionary + " -----> ")
-                if word_dictionary[sorted_word_dictionary[índice_aleatorio_word_dictionary]] == resultado_word_dictionary:
-                    print(f"{Fore.green}Correcto!{Style.reset}\n{sorted_word_dictionary[índice_aleatorio_word_dictionary]}  ----> {word_dictionary[sorted_word_dictionary[índice_aleatorio_word_dictionary]]}\n\n")
-                else:
-                    print(f"{Fore.red}Incorrecto!{Style.reset}\n{sorted_word_dictionary[índice_aleatorio_word_dictionary]} ----> {word_dictionary[sorted_word_dictionary[índice_aleatorio_word_dictionary]]}\n\n")
+        user_input = input(
+            item_original_lang + " -----> ")
+        if item_translated_lang == user_input:
+            print(
+                f"{Fore.green}Correcto!{Style.reset}\n{item_original_lang}  ----> {item_translated_lang}\n\n")
+            words_guessed_correctly += 1
+        else:
+            print(
+                f"{Fore.red}Incorrecto!{Style.reset}\n{item_original_lang}  ----> {item_translated_lang}\n\n")
+
+        word_dictionary_copy.pop(item_original_lang)
+
+    return words_guessed_correctly
 
 
 def show(word_dictionary):
@@ -382,239 +381,273 @@ def show(word_dictionary):
             max_len_word_dictionary = len(element)
 
     for element in word_dictionary:
-        print(element, (max_len_word_dictionary - len(element)) * " ", "         ", word_dictionary[element])            
+        print(element, (max_len_word_dictionary - len(element))
+              * " ", "         ", word_dictionary[element])
 
 
 def main() -> int:
     return_result = 0
 
     general_input = input("¡Bienvenido al repasador de alemán!\n\n"
-                        
-                        "¿Qué quieres hacer hoy?\n\n"
-                        
-                        "Repasar vocabulario ---> Pulse 1\n"
-                        
-                        "Exponer las listas de vocabulario ---> Pulse 2\n"
-                        
-                        )
 
+                          "¿Qué quieres hacer hoy?\n\n"
 
+                          "Repasar vocabulario ---> Pulse 1\n"
+
+                          "Exponer las listas de vocabulario ---> Pulse 2\n"
+
+                          )
 
     if general_input == "1":
+        total_words_reviewed = 0
+        words_guessed_correctly = 0
+        vocab_input = ""
+
+        while "exit" != vocab_input:
+            print(len(dias_meses_y_estaciones))
+
+            vocab_input = input("¿Qué vocabulario quieres repasar?\n\n"
+
+                                "Verbos/acciones ---> die Verben  :  Pulse 1\n"
+
+                                "Preposiciones, conjunciones y conectores ---> Präpositionen, Konjunktionen und Konnektoren  :  Pulse 2\n"
+
+                                "Vocabulario misceláneo ---> Vermischt Wortschatz  :  Pulse 3\n"
+
+                                "Los colores ---> die Farben  :  Pulse 4\n"
+
+                                "Los días, meses y estaciones del año ---> die Jahreszeiten und die Monate  :  Pulse 5\n"
+
+                                "Las partes de la cara ---> das Gesicht  :  Pulse 6\n"
+
+                                "Los medios de transporte ---> die Transportmittel  :  Pulse 7\n"
+
+                                "La ropa ---> die Kleider  :  Pulse 8\n"
+
+                                "Las partes del cuerpo humano ---> der Körper  :  Pulse 9\n"
+
+                                "Los animales ---> die Tiere  :  Pulse 10\n"
+
+                                "Los deportes ---> die Sporte  :  Pulse 11\n"
+
+                                "La familia ---> die Familie  :  Pulse 12\n"
+
+                                "Las partes de la casa ---> das Haus  :  Pulse 13\n"
+
+                                "Las profesiones ---> die Berufe  :  Pulse 14\n"
+
+                                "La ciudad ---> die Stadt  :  Pulse 15\n"
+
+                                "El paisaje ---> die Landschaft  :  Pulse 16\n"
+
+                                "Las frutas y verduras ---> das Obst und Gemüse  :  Pulse 17\n"
+
+                                "El mobiliario ---> das Mobiliar  :  Pulse 18\n"
+
+                                "El colegio ---> die Schule  :  Pulse 19\n"
+
+                                "La salud ---> die Gesundheit  :  Pulse 20\n"
+
+                                "El tiempo ---> das Wetter  :  Pulse 21\n"
+
+                                "Use el comando 'exit' para salir\n\n"
+                                )
+
+            if vocab_input == "4":
+                words_guessed_correctly += learner(colores)
+                total_words_reviewed += len(colores)
+
+            elif vocab_input == "5":
+                words_guessed_correctly += learner(dias_meses_y_estaciones)
+                total_words_reviewed += len(dias_meses_y_estaciones)
+
+            elif vocab_input == "6":
+                words_guessed_correctly += learner(partes_de_la_cara)
+                total_words_reviewed += len(partes_de_la_cara)
+
+            elif vocab_input == "7":
+                words_guessed_correctly += learner(medios_de_transporte)
+                total_words_reviewed += len(medios_de_transporte)
+
+            elif vocab_input == "8":
+                words_guessed_correctly += learner(ropa)
+                total_words_reviewed += len(ropa)
+
+            elif vocab_input == "9":
+                words_guessed_correctly += learner(partes_del_cuerpo_humano)
+                total_words_reviewed += len(partes_del_cuerpo_humano)
+
+            elif vocab_input == "10":
+                words_guessed_correctly += learner(animales)
+                total_words_reviewed += len(animales)
+
+            elif vocab_input == "11":
+                words_guessed_correctly += learner(deportes)
+                total_words_reviewed += len(deportes)
+
+            elif vocab_input == "12":
+                words_guessed_correctly += learner(familia)
+                total_words_reviewed += len(familia)
+
+            elif vocab_input == "13":
+                words_guessed_correctly += learner(partes_de_la_casa)
+                total_words_reviewed += len(partes_de_la_casa)
+
+            elif vocab_input == "14":
+                words_guessed_correctly += learner(profesiones)
+                total_words_reviewed += len(profesiones)
+
+            elif vocab_input == "15":
+                words_guessed_correctly += learner(ciudad)
+                total_words_reviewed += len(ciudad)
+
+            elif vocab_input == "16":
+                words_guessed_correctly += learner(paisaje)
+                total_words_reviewed += len(paisaje)
+
+            elif vocab_input == "17":
+                words_guessed_correctly += learner(frutas_y_verduras)
+                total_words_reviewed += len(frutas_y_verduras)
+
+            elif vocab_input == "18":
+                words_guessed_correctly += learner(mobiliario)
+                total_words_reviewed += len(mobiliario)
+
+            elif vocab_input == "19":
+                words_guessed_correctly += learner(colegio)
+                total_words_reviewed += len(colegio)
+
+            elif vocab_input == "20":
+                words_guessed_correctly += learner(salud)
+                total_words_reviewed += len(salud)
+
+            elif vocab_input == "21":
+                words_guessed_correctly += learner(tiempo)
+                total_words_reviewed += len(tiempo)
+
+            else:
+                continue
+
+        if (0 < total_words_reviewed):
+            update_stats(
+                int((words_guessed_correctly / total_words_reviewed) * 100)
+            )
 
 
-        vocab_input = input("¿Qué vocabulario quieres repasar?\n\n"
-                            
-                            "Verbos/acciones ---> die Verben  :  Pulse 1\n"
-                            
-                            "Preposiciones, conjunciones y conectores ---> Präpositionen, Konjunktionen und Konnektoren  :  Pulse 2\n"
-                            
-                            "Vocabulario misceláneo ---> Vermischt Wortschatz  :  Pulse 3\n"
-                        
-                            "Los colores ---> die Farben  :  Pulse 4\n"
-
-                            "Los días, meses y estaciones del año ---> die Jahreszeiten und die Monate  :  Pulse 5\n"
-
-                            "Las partes de la cara ---> das Gesicht  :  Pulse 6\n"
-
-                            "Los medios de transporte ---> die Transportmittel  :  Pulse 7\n"
-
-                            "La ropa ---> die Kleider  :  Pulse 8\n"
-
-                            "Las partes del cuerpo humano ---> der Körper  :  Pulse 9\n"
-
-                            "Los animales ---> die Tiere  :  Pulse 10\n"
-                            
-                            "Los deportes ---> die Sporte  :  Pulse 11\n"
-                            
-                            "La familia ---> die Familie  :  Pulse 12\n"
-                            
-                            "Las partes de la casa ---> das Haus  :  Pulse 13\n"
-                            
-                            "Las profesiones ---> die Berufe  :  Pulse 14\n"
-                            
-                            "La ciudad ---> die Stadt  :  Pulse 15\n"
-                            
-                            "El paisaje ---> die Landschaft  :  Pulse 16\n"
-                            
-                            "Las frutas y verduras ---> das Obst und Gemüse  :  Pulse 17\n"
-                            
-                            "El mobiliario ---> das Mobiliar  :  Pulse 18\n"
-                            
-                            "El colegio ---> die Schule  :  Pulse 19\n"
-                            
-                            "La salud ---> die Gesundheit  :  Pulse 20\n"
-                            
-                            "El tiempo ---> das Wetter  :  Pulse 21\n\n"
-                            )
-        
-        if vocab_input == "4":
-            learner(colores)
-        
-        elif vocab_input == "5":
-            learner(dias_meses_y_estaciones)
-        
-        elif vocab_input == "6":
-            learner(partes_de_la_cara)
-        
-        elif vocab_input == "7":
-            learner(medios_de_transporte)
-        
-        elif vocab_input == "8":
-            learner(ropa)
-        
-        elif vocab_input == "9":
-            learner(partes_del_cuerpo_humano)
-        
-        elif vocab_input == "10":
-            learner(animales)
-        
-        elif vocab_input == "11":
-            learner(deportes)
-        
-        elif vocab_input == "12":
-            learner(familia)
-        
-        elif vocab_input == "13":
-            learner(partes_de_la_casa)
-        
-        elif vocab_input == "14":
-            learner(profesiones)
-        
-        elif vocab_input == "15":
-            learner(ciudad)
-        
-        elif vocab_input == "16":
-            learner(paisaje)
-        
-        elif vocab_input == "17":
-            learner(frutas_y_verduras)
-        
-        elif vocab_input == "18":
-            learner(mobiliario)
-            
-        elif vocab_input == "19":
-            learner(colegio)
-            
-        elif vocab_input == "20":
-            learner(salud)
-            
-        elif vocab_input == "21":
-            learner(tiempo)
-
-        else:
-            return_result = 1 # error
-        
-        update_stats()
-
-    #_________________________________________________________________________________________________________________________#
-
+    # _________________________________________________________________________________________________________________________#
 
     elif general_input == "2":
-        
-        lists_input = input("¿Qué listas de vocabulario quieres exponer?\n\n"
-                            
-                            "Verbos/acciones ---> die Verben  :  Pulse 1\n"
-                            
-                            "Preposiciones, conjunciones y conectores ---> Präpositionen, Konjunktionen und Konnektoren  :  Pulse 2\n"
-                            
-                            "Vocabulario misceláneo ---> Vermischt Wortschatz  :  Pulse 3\n"
-                        
-                            "Los colores ---> die Farben  :  Pulse 4\n"
 
-                            "Los días, meses y estaciones del año ---> die Jahreszeiten und die Monate  :  Pulse 5\n"
+        lists_input = ""
 
-                            "Las partes de la cara ---> das Gesicht  :  Pulse 6\n"
+        while "exit" != lists_input:
 
-                            "Los medios de transporte ---> die Transportmittel  :  Pulse 7\n"
+            lists_input = input("¿Qué listas de vocabulario quieres exponer?\n\n"
 
-                            "La ropa ---> die Kleider  :  Pulse 8\n"
+                                "Verbos/acciones ---> die Verben  :  Pulse 1\n"
 
-                            "Las partes del cuerpo humano ---> der Körper  :  Pulse 9\n"
+                                "Preposiciones, conjunciones y conectores ---> Präpositionen, Konjunktionen und Konnektoren  :  Pulse 2\n"
 
-                            "Los animales ---> die Tiere  :  Pulse 10\n"
-                            
-                            "Los deportes ---> die Sporte  :  Pulse 11\n"
-                            
-                            "La familia ---> die Familie  :  Pulse 12\n"
-                            
-                            "Las partes de la casa ---> das Haus  :  Pulse 13\n"
-                            
-                            "Las profesiones ---> die Berufe  :  Pulse 14\n"
-                            
-                            "La ciudad ---> die Stadt  :  Pulse 15\n"
-                            
-                            "El paisaje ---> die Landschaft  :  Pulse 16\n"
-                            
-                            "Las frutas y verduras ---> das Obst und Gemüse  :  Pulse 17\n"
-                            
-                            "El mobiliario ---> das Mobiliar  :  Pulse 18\n"
-                            
-                            "El colegio ---> die Schule  :  Pulse 19\n"
-                            
-                            "La salud ---> die Gesundheit  :  Pulse 20\n"
-                            
-                            "El tiempo ---> das Wetter  :  Pulse 21\n\n"
-                            )
+                                "Vocabulario misceláneo ---> Vermischt Wortschatz  :  Pulse 3\n"
 
-        if lists_input == "4":
-            show(colores)
-        
-        elif lists_input == "5":
-            show(dias_meses_y_estaciones)
-        
-        elif lists_input == "6":
-            show(partes_de_la_cara)
-        
-        elif lists_input == "7":
-            show(medios_de_transporte)
-        
-        elif lists_input == "8":
-            show(ropa)
-        
-        elif lists_input == "9":
-            show(partes_del_cuerpo_humano)
-        
-        elif lists_input == "10":
-            show(animales)
-        
-        elif lists_input == "11":
-            show(deportes)
-        
-        elif lists_input == "12":
-            show(familia)
-        
-        elif lists_input == "13":
-            show(partes_de_la_casa)
-        
-        elif lists_input == "14":
-            show(profesiones)
-        
-        elif lists_input == "15":
-            show(ciudad)
-        
-        elif lists_input == "16":
-            show(paisaje)
-        
-        elif lists_input == "17":
-            show(frutas_y_verduras)
-        
-        elif lists_input == "18":
-            show(mobiliario)
-            
-        elif lists_input == "19":
-            show(colegio)
-            
-        elif lists_input == "20":
-            show(salud)
-            
-        elif lists_input == "21":
-            show(tiempo)
-        
-        else:
-            return_result = 1 # error
-    
-    return return_result
+                                "Los colores ---> die Farben  :  Pulse 4\n"
+
+                                "Los días, meses y estaciones del año ---> die Jahreszeiten und die Monate  :  Pulse 5\n"
+
+                                "Las partes de la cara ---> das Gesicht  :  Pulse 6\n"
+
+                                "Los medios de transporte ---> die Transportmittel  :  Pulse 7\n"
+
+                                "La ropa ---> die Kleider  :  Pulse 8\n"
+
+                                "Las partes del cuerpo humano ---> der Körper  :  Pulse 9\n"
+
+                                "Los animales ---> die Tiere  :  Pulse 10\n"
+
+                                "Los deportes ---> die Sporte  :  Pulse 11\n"
+
+                                "La familia ---> die Familie  :  Pulse 12\n"
+
+                                "Las partes de la casa ---> das Haus  :  Pulse 13\n"
+
+                                "Las profesiones ---> die Berufe  :  Pulse 14\n"
+
+                                "La ciudad ---> die Stadt  :  Pulse 15\n"
+
+                                "El paisaje ---> die Landschaft  :  Pulse 16\n"
+
+                                "Las frutas y verduras ---> das Obst und Gemüse  :  Pulse 17\n"
+
+                                "El mobiliario ---> das Mobiliar  :  Pulse 18\n"
+
+                                "El colegio ---> die Schule  :  Pulse 19\n"
+
+                                "La salud ---> die Gesundheit  :  Pulse 20\n"
+
+                                "El tiempo ---> das Wetter  :  Pulse 21\n"
+
+                                "Use el comando 'exit' para salir\n\n"
+                                )
+
+            if lists_input == "4":
+                show(colores)
+
+            elif lists_input == "5":
+                show(dias_meses_y_estaciones)
+
+            elif lists_input == "6":
+                show(partes_de_la_cara)
+
+            elif lists_input == "7":
+                show(medios_de_transporte)
+
+            elif lists_input == "8":
+                show(ropa)
+
+            elif lists_input == "9":
+                show(partes_del_cuerpo_humano)
+
+            elif lists_input == "10":
+                show(animales)
+
+            elif lists_input == "11":
+                show(deportes)
+
+            elif lists_input == "12":
+                show(familia)
+
+            elif lists_input == "13":
+                show(partes_de_la_casa)
+
+            elif lists_input == "14":
+                show(profesiones)
+
+            elif lists_input == "15":
+                show(ciudad)
+
+            elif lists_input == "16":
+                show(paisaje)
+
+            elif lists_input == "17":
+                show(frutas_y_verduras)
+
+            elif lists_input == "18":
+                show(mobiliario)
+
+            elif lists_input == "19":
+                show(colegio)
+
+            elif lists_input == "20":
+                show(salud)
+
+            elif lists_input == "21":
+                show(tiempo)
+
+            else:
+                continue
+
+    return 0
+
 
 if __name__ == '__main__':
     sys.exit(main())
