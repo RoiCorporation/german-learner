@@ -27,7 +27,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y postgresql-client
 
-          STATS=$(psql "$DATABASE_URL" -X -q -t -A -F ',' \
+          STATS=$(psql "$STATS_DB_URL" -X -q -t -A -F ',' \
             -c "SELECT hit_rate_percentage, streak_days FROM stats LIMIT 1;")
 
           IFS=',' read -r HIT_RATE_PERCENTAGE STREAK_DAYS <<< "$STATS"
