@@ -1,7 +1,7 @@
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-![Current streak badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/streak-badge.json&00009)
-![Hit rate badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/hit-rate-badge.json&00009)
-![Word count badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/word-count-badge.json&00009)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)&emsp;
+![Current streak badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/streak-badge.json&00001)&emsp;
+![Hit rate badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/hit-rate-badge.json&00001)&emsp;
+![Word count badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/word-count-badge.json&00001)
 
 
 
