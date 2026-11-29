@@ -72,6 +72,6 @@ jobs:
           gistID: ${{ env.GIST_ID }}
           filename: ${{ env.WORD_COUNT_BADGE_GIST_JSON }}
           label: 💬 Word count
-          message: ${{ env.WORD_COUNT }} days
+          message: ${{ env.WORD_COUNT }} words
           valColorRange: ${{ env.WORD_COUNT }}
           color: blue
