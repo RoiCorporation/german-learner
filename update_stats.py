@@ -1,29 +1,62 @@
-import json
 from datetime import datetime
-from constants import *
+import psycopg2
+from dotenv import load_dotenv
+import os
 
 
 def update_execution_stats() -> None:
-    with open(STATS_FILENAME, "r") as stats_file_read:
-        stats_dict = json.load(stats_file_read)
-        execution_data = stats_dict["execution_stats"]
-        last_date_used = datetime.strptime(
-            execution_data["last_date_used"],
-            DATETIME_FORMAT
-        )
 
-        if 1 >= ((datetime.now() - last_date_used).days):
-            # Streak continues, it must be increased
-            execution_data["streak_days"] = execution_data["streak_days"] + 1
+    # Load environment variables from .env
+    load_dotenv()
 
-        else:
-            # Streak broken, it must be reset
-            execution_data["streak_days"] = 1
+    # Fetch variables
+    DATABASE_URL = os.getenv("DATABASE_URL")
 
-        #  Update last date used field to today
-        execution_data["last_date_used"] = str(
-            datetime.now().strftime(DATETIME_FORMAT)
-        )
+    # Connect to the database
+    connection = psycopg2.connect(DATABASE_URL)
 
-        with open(STATS_FILENAME, "w") as stats_file_write:
-            json.dump(stats_dict, stats_file_write, indent=4)
+    cursor = connection.cursor()
+
+    # Create table if it doesn't exist
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS stats (
+            id SERIAL PRIMARY KEY,
+            hit_rate_percentage INTEGER NOT NULL 
+                CHECK (hit_rate_percentage >= 0)
+                CHECK (hit_rate_percentage <= 100),
+            streak_days INTEGER NOT NULL CHECK (streak_days >= 0),
+            last_date_used DATE NOT NULL
+        );
+    """)
+
+    # Insert current values (only if table is empty)
+    cursor.execute("""
+        INSERT INTO stats (hit_rate_percentage, streak_days, last_date_used)
+        SELECT 0, 0, CURRENT_DATE
+        WHERE NOT EXISTS (
+            SELECT 1 FROM stats
+        );
+    """)
+    connection.commit()
+
+    # Get current stats
+    cursor.execute("SELECT * FROM stats;")
+    _, hit_rate_percentage, streak_days, last_date_used = cursor.fetchall()[0]
+
+    if 1 >= ((datetime.date(datetime.now()) - last_date_used).days):
+        # Streak continues, it must be increased
+        streak_days = streak_days + 1
+
+    else:
+        # Streak broken, it must be reset
+        streak_days = 1
+
+    # Update stats
+    cursor.execute(f"""
+        UPDATE stats 
+        SET 
+            (hit_rate_percentage, streak_days, last_date_used) = 
+            ({hit_rate_percentage}, {streak_days}, CURRENT_DATE)
+        WHERE id = 1;
+    """)
+    connection.commit()
