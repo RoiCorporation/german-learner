@@ -24,7 +24,7 @@ jobs:
       # Read stats from the JSON file
       - name: Read stats
         run: |
-          echo "streak_days=$(jq -r '.learner_performance.streak_days' ${{ env.STATS_FILE_PATH }})" >> $GITHUB_ENV
+          echo "streak_days=$(jq -r '.execution_stats.streak_days' ${{ env.STATS_FILE_PATH }})" >> $GITHUB_ENV
           echo "hit_rate_percentage=$(jq -r '.learner_performance.hit_rate_percentage' ${{ env.STATS_FILE_PATH }})" >> "$GITHUB_ENV"
 
       # Update streak badge
