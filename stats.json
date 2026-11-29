@@ -1,6 +1,9 @@
 {
     "learner_performance": {
-        "streak_days": 2,
         "hit_rate_percentage": 90
+    },
+    "execution_stats": {
+        "streak_days": 2,
+        "last_date_used": "2026-11-28 15:20:02"
     }
 }
