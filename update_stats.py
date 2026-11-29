@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 import os
 
 
-def update_execution_stats() -> None:
+def update_stats() -> None:
 
     # Load environment variables from .env
     load_dotenv()
@@ -18,7 +18,7 @@ def update_execution_stats() -> None:
     cursor = connection.cursor()
 
     # Create table if it doesn't exist
-    cursor.execute("""
+    cursor.execute(query="""
         CREATE TABLE IF NOT EXISTS stats (
             id SERIAL PRIMARY KEY,
             hit_rate_percentage INTEGER NOT NULL 
@@ -30,7 +30,7 @@ def update_execution_stats() -> None:
     """)
 
     # Insert current values (only if table is empty)
-    cursor.execute("""
+    cursor.execute(query="""
         INSERT INTO stats (hit_rate_percentage, streak_days, last_date_used)
         SELECT 0, 0, CURRENT_DATE
         WHERE NOT EXISTS (
@@ -40,7 +40,7 @@ def update_execution_stats() -> None:
     connection.commit()
 
     # Get current stats
-    cursor.execute("SELECT * FROM stats;")
+    cursor.execute(query="SELECT * FROM stats;")
     _, hit_rate_percentage, streak_days, last_date_used = cursor.fetchall()[0]
 
     if 1 >= ((datetime.date(datetime.now()) - last_date_used).days):
@@ -52,7 +52,7 @@ def update_execution_stats() -> None:
         streak_days = 1
 
     # Update stats
-    cursor.execute(f"""
+    cursor.execute(query=f"""
         UPDATE stats 
         SET 
             (hit_rate_percentage, streak_days, last_date_used) = 

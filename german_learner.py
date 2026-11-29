@@ -4,7 +4,7 @@
 import sys
 import random
 from colored import Fore, Style
-from update_stats import update_execution_stats
+from update_stats import update_stats
 
 
 
@@ -505,7 +505,7 @@ def main() -> int:
         else:
             return_result = 1 # error
         
-        update_execution_stats()
+        update_stats()
 
     #_________________________________________________________________________________________________________________________#
 
