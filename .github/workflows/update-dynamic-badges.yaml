@@ -2,7 +2,7 @@ name: Update dynamic badges
 
 on:
   schedule:
-    - cron: "0 3 * * *"  # Run at 03:00 every day
+    - cron: "36 7 * * *"  # Run at 07:36 every day
 
 jobs:
   update-badges:
