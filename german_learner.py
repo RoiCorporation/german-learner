@@ -98,7 +98,7 @@ animales = {'el perro, -s': 'der Hund, die Hunde', 'la perra, -s': 'die Hündin,
             'el gato, -s': 'der Kater, die Kater', 'la gata, -s': 'die Katze, die Katzen',
             'el ratón, -es': 'die Maus, die Mäuse', 'la rata, -s': 'die Ratte, die Ratten', 'la liebre, -s': 'der Hase, die Hasen',
             'el conejo, -s': 'das Kaninchen, die Kaninchen', 'el zorro, -s': 'der Fuchs, die Füchse', 'la zorra, -s': 'die Füchsin, die Füchsinnen',
-            'el lobo, -s': 'der Wolf, die Wölfe', 'la loba, -s': 'die Wölfin, die Wölfe', 'el cerdo, -s': 'das Schwein, die Schweine',
+            'el lobo, -s': 'der Wolf, die Wölfe', 'la loba, -s': 'die Wölfin, die Wölfinnen', 'el cerdo, -s': 'das Schwein, die Schweine',
             'la oveja, -s': 'das Schaf, die Schafe', 'la cabra, -s': 'die Ziege, die Ziegen', 'la vaca, -s': 'die Kuh, die Kühe',
             'el burro, -s': 'der Esel, die Esel', 'la burra, -s': 'die Eselin, die Eselinnen',
             'el toro, -s': 'der Stier, die Stiere', 'el caballo, -s': 'das Pferd, die Pferde', 'la yegua, -s': 'die Stute, die Stuten',
@@ -366,7 +366,7 @@ def learner(word_dictionary: dict[str, str]) -> int:
                 f"{Fore.red}Incorrecto!{Style.reset}\n{item_original_lang}  ----> {item_translated_lang}\n\n")
 
         word_dictionary_copy.pop(item_original_lang)
-        
+
     print("\n")
     return words_guessed_correctly
 
@@ -386,10 +386,11 @@ def show(word_dictionary: dict[str, str]) -> None:
               * " ", "         ", word_dictionary[element])
     print("\n")
 
+
 def calculate_word_count() -> int:
     return (
-        len(colores) + len(dias_meses_y_estaciones) * len(partes_de_la_cara) +
-        len(medios_de_transporte) * len(ropa) + len(partes_del_cuerpo_humano) +
+        len(colores) + len(dias_meses_y_estaciones) + len(partes_de_la_cara) +
+        len(medios_de_transporte) + len(ropa) + len(partes_del_cuerpo_humano) +
         len(animales) + len(deportes) + len(familia) + len(partes_de_la_casa) +
         len(profesiones) + len(ciudad) + len(paisaje) + len(frutas_y_verduras) +
         len(mobiliario) + len(colegio) + len(salud) + len(tiempo)
@@ -469,15 +470,18 @@ def main() -> int:
                 total_words_reviewed += len(colores)
 
             elif vocab_input == "5":
-                words_guessed_correctly += learner(word_dictionary=dias_meses_y_estaciones)
+                words_guessed_correctly += learner(
+                    word_dictionary=dias_meses_y_estaciones)
                 total_words_reviewed += len(dias_meses_y_estaciones)
 
             elif vocab_input == "6":
-                words_guessed_correctly += learner(word_dictionary=partes_de_la_cara)
+                words_guessed_correctly += learner(
+                    word_dictionary=partes_de_la_cara)
                 total_words_reviewed += len(partes_de_la_cara)
 
             elif vocab_input == "7":
-                words_guessed_correctly += learner(word_dictionary=medios_de_transporte)
+                words_guessed_correctly += learner(
+                    word_dictionary=medios_de_transporte)
                 total_words_reviewed += len(medios_de_transporte)
 
             elif vocab_input == "8":
@@ -485,7 +489,8 @@ def main() -> int:
                 total_words_reviewed += len(ropa)
 
             elif vocab_input == "9":
-                words_guessed_correctly += learner(word_dictionary=partes_del_cuerpo_humano)
+                words_guessed_correctly += learner(
+                    word_dictionary=partes_del_cuerpo_humano)
                 total_words_reviewed += len(partes_del_cuerpo_humano)
 
             elif vocab_input == "10":
@@ -501,7 +506,8 @@ def main() -> int:
                 total_words_reviewed += len(familia)
 
             elif vocab_input == "13":
-                words_guessed_correctly += learner(word_dictionary=partes_de_la_casa)
+                words_guessed_correctly += learner(
+                    word_dictionary=partes_de_la_casa)
                 total_words_reviewed += len(partes_de_la_casa)
 
             elif vocab_input == "14":
@@ -517,7 +523,8 @@ def main() -> int:
                 total_words_reviewed += len(paisaje)
 
             elif vocab_input == "17":
-                words_guessed_correctly += learner(word_dictionary=frutas_y_verduras)
+                words_guessed_correctly += learner(
+                    word_dictionary=frutas_y_verduras)
                 total_words_reviewed += len(frutas_y_verduras)
 
             elif vocab_input == "18":
@@ -541,7 +548,8 @@ def main() -> int:
 
         if (0 < total_words_reviewed):
             update_stats(
-                new_hit_rate_percentage=int((words_guessed_correctly / total_words_reviewed) * 100),
+                new_hit_rate_percentage=int(
+                    (words_guessed_correctly / total_words_reviewed) * 100),
                 word_count=calculate_word_count()
             )
 
