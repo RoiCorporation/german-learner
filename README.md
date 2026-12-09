@@ -1,6 +1,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](/LICENSE)
-![Current streak badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/streak-badge.json)
 ![Hit rate badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/hit-rate-badge.json)
+![Current streak badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/current-streak-badge.json)
+![Longest streak badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/longest-streak-badge.json)
 ![Word count badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/word-count-badge.json)
 
 
