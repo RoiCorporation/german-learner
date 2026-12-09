@@ -1,8 +1,8 @@
 name: Update dynamic badges
 
-on: [push]
-  #schedule:
-  #  - cron: "10 18 * * *"  # Run at 18:10 UTC every day
+on:
+  schedule:
+    - cron: "10 18 * * *"  # Run at 18:10 UTC every day
 
 jobs:
   update-badges:
