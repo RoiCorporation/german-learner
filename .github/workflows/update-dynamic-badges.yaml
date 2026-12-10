@@ -75,7 +75,7 @@ jobs:
           filename: ${{ env.LONGEST_STREAK_BADGE_GIST_JSON }}
           label: 🥇 Longest streak
           message: ${{ env.LONGEST_STREAK_DAYS }} days
-          color: orange
+          color: "#FF039A"
           cacheSeconds: 3600
 
       # Update word count badge
@@ -88,3 +88,4 @@ jobs:
           label: 💬 Word count
           message: ${{ env.WORD_COUNT }} words
           color: blue
+          cacheSeconds: 3600
