@@ -175,8 +175,8 @@ partes_de_la_casa = {"la habitación, -es(1)": "das Zimmer, die Zimmer", "la hab
                      "el jardín, -es": "der Garten, die Gärten", "el techo, -s": "das Dach, die Dächer",
                      "el tejado, -s": "das Dach, die Dächer", "el suelo, -s(1)": "der Grund, die Gründe",
                      "el suelo, -s(2)": "der Boden, die Böden", "la pared, -es": "die Wand, die Wände",
-                     "el pasillo, -s": "der Flur, die Flure", "la escalera, -s": "die Treppe, die Treppen",
-                     "el ascensor, -es": "der Fahrstuhl, die Fahrstühle"}
+                     "el pasillo, -s(1)": "der Gang, die Gänge", "el pasillo, -s(2)": "der Flur, die Flure", "la escalera, -s": "die Treppe, die Treppen",
+                     "el ascensor, -es(1)": "der Aufzug, die Aufzüge", "el ascensor, -es(2)": "der Fahrstuhl, die Fahrstühle"}
 
 
 # profesiones
@@ -252,7 +252,8 @@ paisaje = {'la montaña, -s(1)': 'der Berg, die Berge', 'la montaña, -s(2)': 'd
            'la mina, -s': 'das Bergwerk, die Bergwerke', 'la cueva, -s': 'die Höhle, die Höhlen',
            'el árbol, -es': 'der Baum, die Bäume', 'el bosque, -s': 'der Wald, die Wälder',
            'el precipicio, -s': 'der Abgrund, die Abgründe', 'el volcán, -es': 'der Vulkan, die Vulkane',
-           'el camino, -s': 'der Weg, die Wege'}
+           'el camino, -s': 'der Weg, die Wege', 'la flor, -s': 'die Blume, die Blumen',
+           'el arbusto, -s(1)': 'der Strauch, die Sträucher', 'el arbusto, -s(2)': 'der Busch, die Büsche'}
 
 
 # frutas y verduras
@@ -339,6 +340,13 @@ tiempo = {'soleado': 'sonnig', 'nublado(1)': 'bewölkt', 'nublado(2)': 'wolkig',
           'el viento, -s': 'der Wind, die Winde', 'la tormenta, -s': 'das Gewitter, die Gewitter',
           'el temporal, -es': 'der Sturm, die Stürme', 'la helada, -s': 'der Frost, die Fröste'}
 
+# aviacion
+aviacion = {
+    "el vuelo, -s": "der Flug, die Flüge", "el ala, -s": "der Flügel, die Flügel",
+    "el despegue, -s": "der Abflug, die Abflüge", "el aterrizaje, -s(1)": "die Landung, die Landungen",
+    "el aterrizaje, -s(2)": "das Aufsetzen", "el aterrizaje, -s(3)": "das Landen"
+}
+
 
 # _________________________________________________________________________________________________________________________#
 
@@ -393,7 +401,7 @@ def calculate_word_count() -> int:
         len(medios_de_transporte) + len(ropa) + len(partes_del_cuerpo_humano) +
         len(animales) + len(deportes) + len(familia) + len(partes_de_la_casa) +
         len(profesiones) + len(ciudad) + len(paisaje) + len(frutas_y_verduras) +
-        len(mobiliario) + len(colegio) + len(salud) + len(tiempo)
+        len(mobiliario) + len(colegio) + len(salud) + len(tiempo) + len(aviacion)
     )
 
 
