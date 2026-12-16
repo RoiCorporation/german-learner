@@ -469,6 +469,8 @@ def main() -> int:
                                 "La salud ---> die Gesundheit  :  Pulse 20\n"
 
                                 "El tiempo ---> das Wetter  :  Pulse 21\n"
+                                
+                                "La aviación ---> das Flugwesen  :  Pulse 22\n"
 
                                 "Use el comando 'exit' para salir\n\n"
                                 )
@@ -551,6 +553,10 @@ def main() -> int:
                 words_guessed_correctly += learner(word_dictionary=tiempo)
                 total_words_reviewed += len(tiempo)
 
+            elif vocab_input == "22":
+                words_guessed_correctly += learner(word_dictionary=aviacion)
+                total_words_reviewed += len(tiempo)
+
             else:
                 continue
 
@@ -612,6 +618,8 @@ def main() -> int:
                                 "La salud ---> die Gesundheit  :  Pulse 20\n"
 
                                 "El tiempo ---> das Wetter  :  Pulse 21\n"
+                                
+                                "La aviación ---> das Flugwesen  :  Pulse 22\n"
 
                                 "Use el comando 'exit' para salir\n\n"
                                 )
@@ -669,6 +677,9 @@ def main() -> int:
 
             elif lists_input == "21":
                 show(word_dictionary=tiempo)
+
+            elif lists_input == "22":
+                show(word_dictionary=aviacion)
 
             else:
                 continue
