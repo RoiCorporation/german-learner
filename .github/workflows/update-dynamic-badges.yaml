@@ -85,7 +85,7 @@ jobs:
           auth: ${{ secrets.DYNAMIC_BADGES_GIST_SECRET }}
           gistID: ${{ env.GIST_ID }}
           filename: ${{ env.WORD_COUNT_BADGE_GIST_JSON }}
-          label: 💬 Word count
+          label: 📖 Word count
           message: ${{ env.WORD_COUNT }} words
           color: blue
           cacheSeconds: 3600

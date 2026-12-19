@@ -343,8 +343,12 @@ tiempo = {'soleado': 'sonnig', 'nublado(1)': 'bewölkt', 'nublado(2)': 'wolkig',
 # aviacion
 aviacion = {
     "el vuelo, -s": "der Flug, die Flüge", "el ala, -s": "der Flügel, die Flügel",
+    "tren de aterrizaje, -s": "das Fahrwerk, die Fahrwerke",
+    "la velocidad, -s": "die Geschwindigkeit, die Geschwindigkeiten", "alcance/autonomía, -s": "die Reichweite, die Reichweiten",
     "el despegue, -s": "der Abflug, die Abflüge", "el aterrizaje, -s(1)": "die Landung, die Landungen",
-    "el aterrizaje, -s(2)": "das Aufsetzen", "el aterrizaje, -s(3)": "das Landen"
+    "el aterrizaje(2)": "das Aufsetzen", "el aterrizaje(3)": "das Landen",
+    "la pista de aterrizaje, -s(1)": "die Bahn, die Bahnen", "la pista de aterrizaje, -s(2)": "die Landebahn, die Landebahnen",
+    "la pista de aterrizaje, -s(3)": "die Rollbahn, die Rollbahnen"
 }
 
 
