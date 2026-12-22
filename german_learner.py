@@ -348,7 +348,10 @@ aviacion = {
     "el despegue, -s": "der Abflug, die Abflüge", "el aterrizaje, -s(1)": "die Landung, die Landungen",
     "el aterrizaje(2)": "das Aufsetzen", "el aterrizaje(3)": "das Landen",
     "la pista de aterrizaje, -s(1)": "die Bahn, die Bahnen", "la pista de aterrizaje, -s(2)": "die Landebahn, die Landebahnen",
-    "la pista de aterrizaje, -s(3)": "die Rollbahn, die Rollbahnen"
+    "la pista de aterrizaje, -s(3)": "die Rollbahn, die Rollbahnen", "la avioneta, -s(1)": "das Sportflugzeug, die Sportflugzeuge",
+    "la avioneta, -s(2)": "das Leichtflugzeug, die Leichtflugzeuge", "el cohete, -s": "die Rakete, die Raketen",
+    "el misil, -es": "die Rakete, die Raketen", "la órbita, -s(1)": "der Orbit, die Orbits", "la órbita, -s(2)": "die Bahn, die Bahnen",
+    "la órbita, -s(3)": "die Umlaufbahn, die Umlaufbahnen"
 }
 
 
