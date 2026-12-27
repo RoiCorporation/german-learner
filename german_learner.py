@@ -562,7 +562,7 @@ def main() -> int:
 
             elif vocab_input == "22":
                 words_guessed_correctly += learner(word_dictionary=aviacion)
-                total_words_reviewed += len(tiempo)
+                total_words_reviewed += len(aviacion)
 
             else:
                 continue
