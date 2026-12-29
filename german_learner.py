@@ -349,9 +349,16 @@ aviacion = {
     "el aterrizaje(2)": "das Aufsetzen", "el aterrizaje(3)": "das Landen",
     "la pista de aterrizaje, -s(1)": "die Bahn, die Bahnen", "la pista de aterrizaje, -s(2)": "die Landebahn, die Landebahnen",
     "la pista de aterrizaje, -s(3)": "die Rollbahn, die Rollbahnen", "la avioneta, -s(1)": "das Sportflugzeug, die Sportflugzeuge",
-    "la avioneta, -s(2)": "das Leichtflugzeug, die Leichtflugzeuge", "el cohete, -s": "die Rakete, die Raketen",
-    "el misil, -es": "die Rakete, die Raketen", "la órbita, -s(1)": "der Orbit, die Orbits", "la órbita, -s(2)": "die Bahn, die Bahnen",
-    "la órbita, -s(3)": "die Umlaufbahn, die Umlaufbahnen"
+    "la avioneta, -s(2)": "das Leichtflugzeug, die Leichtflugzeuge"
+}
+
+# astronomia
+astronomia = {
+    "el cohete, -s": "die Rakete, die Raketen", "el misil, -es": "die Rakete, die Raketen",
+    "la órbita, -s(1)": "der Orbit, die Orbits", "la órbita, -s(2)": "die Bahn, die Bahnen",
+    "la órbita, -s(3)": "die Umlaufbahn, die Umlaufbahnen", "la nave espacial, -s": "die Raumfähre, die Raumfähren",
+    "el cielo, -s": "der Himmel, die Himmel", "el planeta, -s": "der Planet, die Planeten", "la estrella, -s": "der Stern, die Sterne",
+    "el satélite, -s(1)": "der Satellit, die Satelliten", "el satélite, -s(2)": "der Trabant, die Trabanten"
 }
 
 
@@ -408,12 +415,12 @@ def calculate_word_count() -> int:
         len(medios_de_transporte) + len(ropa) + len(partes_del_cuerpo_humano) +
         len(animales) + len(deportes) + len(familia) + len(partes_de_la_casa) +
         len(profesiones) + len(ciudad) + len(paisaje) + len(frutas_y_verduras) +
-        len(mobiliario) + len(colegio) + len(salud) + len(tiempo) + len(aviacion)
+        len(mobiliario) + len(colegio) + len(salud) + len(tiempo) + len(aviacion) +
+        len(astronomia)
     )
 
 
 def main() -> int:
-    return_result = 0
 
     general_input = input("¡Bienvenido al repasador de alemán!\n\n"
 
@@ -478,6 +485,8 @@ def main() -> int:
                                 "El tiempo ---> das Wetter  :  Pulse 21\n"
                                 
                                 "La aviación ---> das Flugwesen  :  Pulse 22\n"
+
+                                "La astronomía ---> die Astronomie  :  Pulse 23\n"
 
                                 "Use el comando 'exit' para salir\n\n"
                                 )
@@ -564,6 +573,10 @@ def main() -> int:
                 words_guessed_correctly += learner(word_dictionary=aviacion)
                 total_words_reviewed += len(aviacion)
 
+            elif vocab_input == "23":
+                words_guessed_correctly += learner(word_dictionary=astronomia)
+                total_words_reviewed += len(astronomia)
+
             else:
                 continue
 
@@ -627,6 +640,8 @@ def main() -> int:
                                 "El tiempo ---> das Wetter  :  Pulse 21\n"
                                 
                                 "La aviación ---> das Flugwesen  :  Pulse 22\n"
+                                
+                                "La astronomía ---> die Astronomie  :  Pulse 23\n"
 
                                 "Use el comando 'exit' para salir\n\n"
                                 )
@@ -687,6 +702,9 @@ def main() -> int:
 
             elif lists_input == "22":
                 show(word_dictionary=aviacion)
+            
+            elif lists_input == "23":
+                show(word_dictionary=astronomia)
 
             else:
                 continue
