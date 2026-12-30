@@ -349,7 +349,8 @@ aviacion = {
     "el aterrizaje(2)": "das Aufsetzen", "el aterrizaje(3)": "das Landen",
     "la pista de aterrizaje, -s(1)": "die Bahn, die Bahnen", "la pista de aterrizaje, -s(2)": "die Landebahn, die Landebahnen",
     "la pista de aterrizaje, -s(3)": "die Rollbahn, die Rollbahnen", "la avioneta, -s(1)": "das Sportflugzeug, die Sportflugzeuge",
-    "la avioneta, -s(2)": "das Leichtflugzeug, die Leichtflugzeuge"
+    "la avioneta, -s(2)": "das Leichtflugzeug, die Leichtflugzeuge", "el motor, -s": "der Motor, die Motoren",
+    "la turbina, -s": "die Turbine, die Turbinen", "motor a reacción, -s": "das Strahltriebwerk, die Strahltriebwerke"
 }
 
 # astronomia
@@ -358,7 +359,8 @@ astronomia = {
     "la órbita, -s(1)": "der Orbit, die Orbits", "la órbita, -s(2)": "die Bahn, die Bahnen",
     "la órbita, -s(3)": "die Umlaufbahn, die Umlaufbahnen", "la nave espacial, -s": "die Raumfähre, die Raumfähren",
     "el cielo, -s": "der Himmel, die Himmel", "el planeta, -s": "der Planet, die Planeten", "la estrella, -s": "der Stern, die Sterne",
-    "el satélite, -s(1)": "der Satellit, die Satelliten", "el satélite, -s(2)": "der Trabant, die Trabanten"
+    "el satélite, -s(1)": "der Satellit, die Satelliten", "el satélite, -s(2)": "der Trabant, die Trabanten",
+    "la Tierra, -s": "die Erde, die Erden", "la Luna, -s": "der Mond, die Monde"
 }
 
 
