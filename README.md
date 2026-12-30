@@ -2,6 +2,7 @@
 
 ![German learner logo](german-learner-logo.png)
 # German Learner
+<br/>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](/LICENSE)
 ![Hit rate badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/hit-rate-badge.json)
@@ -9,7 +10,7 @@
 ![Longest streak badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/longest-streak-badge.json)
 ![Word count badge](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/RoiCorporation/0cd45a7e5bc859007b8ae961aef6b870/raw/word-count-badge.json)
 
-</div>
+</div><br/>
 
 
 
@@ -26,6 +27,7 @@ term.
 If you would like to use, modify or develop your own version of this learner, feel free
 to do so. That said, I wish you the best on your road to master the German vocabulary. 
 Happy learning!
+<br/><br/>
 
 
 
