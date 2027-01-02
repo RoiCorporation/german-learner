@@ -360,7 +360,20 @@ astronomia = {
     "la órbita, -s(3)": "die Umlaufbahn, die Umlaufbahnen", "la nave espacial, -s": "die Raumfähre, die Raumfähren",
     "el cielo, -s": "der Himmel, die Himmel", "el planeta, -s": "der Planet, die Planeten", "la estrella, -s": "der Stern, die Sterne",
     "el satélite, -s(1)": "der Satellit, die Satelliten", "el satélite, -s(2)": "der Trabant, die Trabanten",
-    "la Tierra, -s": "die Erde, die Erden", "la Luna, -s": "der Mond, die Monde"
+    "la Tierra, -s": "die Erde, die Erden", "la Luna, -s": "der Mond, die Monde", "la galaxia, -s": "die Galaxie, die Galaxien",
+    "la constelación, -es(1)": "die Konstellation, die Konstellationen", "la constelación, -es(2)": "das Sternbild, die Sternbilder",
+    "el sistema solar, -s": "das Sonnensystem, die Sonnensysteme", "la Vía Láctea": "die Milchstraße"
+}
+
+# turismo
+turismo = {
+    "el viaje, -s(1)": "die Reise, die Reisen", "el viaje, -s(2)": "die Fahrt, die Fahrten",
+    "la maleta, -s": "der Koffer, die Koffer", "el equipaje": "das Gepäck", "el equipaje de mano": "das Handgepäck",
+    "el billete, -s(1)": "das Ticket, die Tickets", "el billete, -s(2)": "der Fahrschein, die Fahrscheine",
+    "el billete, -s(3)": "die Fahrkarte, die Fahrkarten", "el billete de avión, -s": "das Flugticket, die Flugtickets",
+    "el pasaporte, -s": "der Reisepass, die Reisepässe", "el destino, -s(1)": "das Ziel, die Ziele",
+    "el destino, -s(2)": "das Reiseziel, die Reiseziele", "el pasajero, -s(1)": "der Fahrgast, die Fahrgäste",
+    "el pasajero, -s(2)": "der Fluggast, die Fluggäste"
 }
 
 
@@ -418,7 +431,7 @@ def calculate_word_count() -> int:
         len(animales) + len(deportes) + len(familia) + len(partes_de_la_casa) +
         len(profesiones) + len(ciudad) + len(paisaje) + len(frutas_y_verduras) +
         len(mobiliario) + len(colegio) + len(salud) + len(tiempo) + len(aviacion) +
-        len(astronomia)
+        len(astronomia) + len(turismo)
     )
 
 
@@ -485,10 +498,12 @@ def main() -> int:
                                 "La salud ---> die Gesundheit  :  Pulse 20\n"
 
                                 "El tiempo ---> das Wetter  :  Pulse 21\n"
-                                
+
                                 "La aviación ---> das Flugwesen  :  Pulse 22\n"
 
                                 "La astronomía ---> die Astronomie  :  Pulse 23\n"
+
+                                "El turismo ---> der Tourismus  :  Pulse 24\n"
 
                                 "Use el comando 'exit' para salir\n\n"
                                 )
@@ -579,6 +594,10 @@ def main() -> int:
                 words_guessed_correctly += learner(word_dictionary=astronomia)
                 total_words_reviewed += len(astronomia)
 
+            elif vocab_input == "24":
+                words_guessed_correctly += learner(word_dictionary=turismo)
+                total_words_reviewed += len(turismo)
+
             else:
                 continue
 
@@ -640,10 +659,12 @@ def main() -> int:
                                 "La salud ---> die Gesundheit  :  Pulse 20\n"
 
                                 "El tiempo ---> das Wetter  :  Pulse 21\n"
-                                
+
                                 "La aviación ---> das Flugwesen  :  Pulse 22\n"
-                                
+
                                 "La astronomía ---> die Astronomie  :  Pulse 23\n"
+                                
+                                "El turismo ---> der Tourismus  :  Pulse 24\n"
 
                                 "Use el comando 'exit' para salir\n\n"
                                 )
@@ -704,9 +725,12 @@ def main() -> int:
 
             elif lists_input == "22":
                 show(word_dictionary=aviacion)
-            
+
             elif lists_input == "23":
                 show(word_dictionary=astronomia)
+
+            elif lists_input == "24":
+                show(word_dictionary=turismo)
 
             else:
                 continue
